@@ -70,12 +70,12 @@ public class PawCare {
                         case 4: pet = new Hamster(name, age); 
                             break;
                         default:
-                            System.out.println("⚠ Invalid choice.");
+                            System.out.println("Invalid choice.");
                             continue;
                     }
 
                     petManager.addPet(pet);
-                    System.out.println("🐾 Pet added!");
+                    System.out.println("Pet added!");
 
                 case "2": petManager.displayPets(); break;
 
