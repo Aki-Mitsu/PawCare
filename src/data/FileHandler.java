@@ -22,9 +22,9 @@ public class FileHandler {
         }
     }
 
-    // ==========================================
+    // ==================
     // USER FUNCTIONS
-    // ==========================================
+    // ================
 
     // Save a new user (append to users.txt)
     public static void saveUser(User user) {
@@ -56,9 +56,9 @@ public class FileHandler {
         return null;
     }
 
-    // ==========================================
+    // ==============
     // PET FUNCTIONS
-    // ==========================================
+    // ==============
 
     // Save pets for a user
     public static void savePets(String username, ArrayList<Pet> pets) {

@@ -57,18 +57,33 @@ public class PawCare {
                         continue;
                     }
 
-                    System.out.print("Pet Name: ");
-                    String name = scanner.nextLine();
-                    System.out.print("Pet Age: ");
-                    int age = Integer.parseInt(scanner.nextLine());
+                    String name;
+                    while (true) {
+                        System.out.print("Pet Name: ");
+                        name = scanner.nextLine();
+
+                        if (name.matches("[A-Za-z ]+")) break;
+                        System.out.println("Invalid input. Name must contain letters only.");
+                    }
+
+                    int age;
+                    while (true) {
+                        System.out.print("Pet Age: ");
+                        try {
+                            age = Integer.parseInt(scanner.nextLine());
+                            if (age >= 0) break;
+                            System.out.println("Age cannot be negative.");
+                        } catch (NumberFormatException e) {
+                            System.out.println("Please enter a valid number.");
+                        }
+                    }
 
                     Pet pet = null;
                     switch(choice) {
                         case 1: pet = new Dog(name, age); break;
                         case 2: pet = new Cat(name, age); break;
                         case 3: pet = new Rabbit(name, age); break;
-                        case 4: pet = new Hamster(name, age); 
-                            break;
+                        case 4: pet = new Hamster(name, age); break;
                         default:
                             System.out.println("Invalid choice.");
                             continue;
@@ -76,6 +91,7 @@ public class PawCare {
 
                     petManager.addPet(pet);
                     System.out.println("Pet added!");
+                    break;
 
                 case "2": petManager.displayPets(); break;
 
@@ -95,7 +111,7 @@ public class PawCare {
 
                 case "4":
                     FileHandler.savePets(user.getUsername(), petManager.getPets());
-                    System.out.println("Data saved. Goodbye!");
+                    System.out.println("Data saved. Goodbye" + user.getUsername() + "!");
                     running = false;
                     break;
 
