@@ -1,11 +1,21 @@
 <h1 align = "center">🐈‍⬛ PawCare 🐈‍⬛	</h1>
 <h3 align = "center">🐾	Paw Pals 🐾	</h3>
-<p align = "center">
-<b>CS 2106 </b> <br/>
-Aguila, Al John M. <br/>
-Casanova, Mickhael <br/>
-Torririt, Shawn Janxent
-</p>
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://avatars.githubusercontent.com/u/189685067?v=4" width="150"><br>
+      Aguila, Al John M.
+    </td>
+    <td align="center">
+      <img src="https://avatars.githubusercontent.com/u/191365207?v=4" width="150"><br>
+      Casanova, Mickhael
+    </td>
+    <td align="center">
+      <img src="https://avatars.githubusercontent.com/u/191188359?v=4" width="150"><br>
+      Torririt, Shawn Janxent
+    </td>
+  </tr>
+</table>
 
 ## 🐾 Description/Overview 🐾
 `PawCare` is a simple Java console application that helps users manage their pets by storing details such as name, age, and type. The system allows users to register or log in, add pets, view their list of pets, and remove them when needed. Each pet type (Dog, Cat, Rabbit, Hamster) has its own care tips, making the program interactive and educational.
@@ -142,39 +152,54 @@ Data saved. Goodbye Shiro!
 
 
 ##  🐾 Contributors 🐾
+<div align="center">
 
-<table>
-    <th> PawPals </th>
-    <th> Name </th>
-<tr>
-    <td> <img src="https://avatars.githubusercontent.com/u/189685067?v=4" width="150"> </td>
-    <td><strong>Aguila, Al John M.</strong> <br/>
-    <a href="https://github.com/shirokase" target="_blank">
-    <div align = "center"><img src="https://logos-world.net/wp-content/uploads/2020/11/GitHub-Symbol.png" height="25" width="50" alt="shirokase GitHub">
-            </div>
-        </a>
-    </td>
+<table border="1" cellspacing="5" cellpadding="10">
+    <tr>
+        <th>PawPals</th>
+        <th>Name</th>
+    </tr>
 
-</tr>
 <tr>
-    <td><img src="https://avatars.githubusercontent.com/u/191365207?v=4" width="150"  </td>
-    <td><strong>Casanova, Mickhael</strong> <br/>
-    <a href="htthttps://github.com/akimits25" target="_blank">
-    <div align = "center"><img src="https://logos-world.net/wp-content/uploads/2020/11/GitHub-Symbol.png" height="25" width="50"alt="akimits25 GitHub">
-        </div>
-        </a>
-    </td>
-</tr>
+        <td>
+            <img src="https://avatars.githubusercontent.com/u/189685067?v=4" width="150">
+        </td>
+        <td>
+            <strong>Aguila, Al John M.</strong><br>
+            <a href="https://github.com/shirokase" target="_blank">
+                <div align = "center"> <img src="https://logos-world.net/wp-content/uploads/2020/11/GitHub-Symbol.png" height="25" width="50" alt="shirokase GitHub"> </div>
+            </a>
+        </td>
+    </tr>
+
 <tr>
-    <td><img src="https://avatars.githubusercontent.com/u/191188359?v=4" width="150" </td>
-    <td><strong>Torririt, Shawn Janxent</strong> <br/>
-    <a href="https://github.com/shawnjanxent" target="_blank">
-    <div align = "center"><img src="https://logos-world.net/wp-content/uploads/2020/11/GitHub-Symbol.png" height="25" width="50" alt="shaun GitHub">
-        </div>
-        </a>
-    </td>
-</tr>
+        <td>
+            <img src="https://avatars.githubusercontent.com/u/191365207?v=4" width="150">
+        </td>
+        <td>
+            <strong>Casanova, Mickhael</strong><br>
+            <a href="https://github.com/akimits25" target="_blank">
+                <div align = "center"> <img src="https://logos-world.net/wp-content/uploads/2020/11/GitHub-Symbol.png" height="25" width="50" alt="akimits25 GitHub"> </div>
+            </a>
+        </td>
+    </tr>
+
+<tr>
+        <td>
+            <img src="https://avatars.githubusercontent.com/u/191188359?v=4" width="150">
+        </td>
+        <td>
+            <strong>Torririt, Shawn Janxent</strong><br>
+            <a href="https://github.com/shawnjanxent" target="_blank">
+                <div align = "center"> <img src="https://logos-world.net/wp-content/uploads/2020/11/GitHub-Symbol.png" height="25" width="50" alt="shawnjanxent GitHub"> </div>
+            </a>
+        </td>
+    </tr>
+
 </table>
+
+</div>
+
 
 ##  🐾 Acknowledgment 🐾
 We would like to give our sincere thanks to everyone who supported us while working on this project.
