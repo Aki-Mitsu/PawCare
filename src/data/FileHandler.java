@@ -12,22 +12,29 @@ import java.util.ArrayList;
 
 public class FileHandler {
 
-    // File to store user credentials
-    private static final String USER_FILE = "users.txt";  
-    // Folder to store each user's pet data
-    private static final String PET_FOLDER = "pets_data";
+    // Folder to store user credentials
+    private static final String USER_FOLDER = "src/data/user_data";  
+    private static final String USER_FILE = USER_FOLDER + "/users.txt";
 
-    // Static block ensures the pets folder exists before any operations
+    // Folder to store each user's pet data
+    private static final String PET_FOLDER = "src/data/pets_data";
+
+    // File to store user credentials
+    
     static {
         File folder = new File(PET_FOLDER);
         if (!folder.exists()) {
             folder.mkdir();
         }
+
+        // Ensure the 'data' folder exists for the user file
+        File userFileFolder = new File(USER_FOLDER);
+        if (!userFileFolder.exists()) {
+            userFileFolder.mkdir();
+        }
     }
 
-    // ==================
     // USER FUNCTIONS
-    // ================
 
     /**
      * Saves a new user by appending their username and password to users.txt

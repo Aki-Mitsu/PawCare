@@ -10,43 +10,64 @@ import system.AuthService;
 import system.PetManager;
 import data.FileHandler;
 import java.util.Scanner;
-
 public class PawCare {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         User user = null;
 
-        System.out.println("🐾 Welcome to PawCare 🐾");
+        // Welcome message
+        System.out.println("=================================");
+        System.out.println("|\tWelcome to PawCare\t|");
+        System.out.println("=================================");
 
+        // Login and Register loop until user successfully logs in
         while(user == null) {
-            System.out.println("\n1. Login\n2. Register");
-            System.out.print("Choose option: ");
+            System.out.println("|\tChoose option: \t\t|");
+            System.out.println("|\t\t\t\t|");
+            System.out.println("|\t1. Login\t\t|\n|\t2. Register\t\t|");
+            System.out.print("|\t\t\t\t|");
+            System.out.println("\n=================================");
+            // Handle user choice for login or registration
             switch(scanner.nextLine()) {
                 case "1": user = AuthService.login(scanner); break;
                 case "2": user = AuthService.register(scanner); break;
-                default: System.out.println("Invalid choice.");
+                default: 
+                        System.out.println("Invalid choice.");
+                        System.out.println("=================================");
             }
         }
 
+        // Initialize PetManager and load saved pets for the logged-in user
         PetManager petManager = new PetManager();
         petManager.getPets().addAll(FileHandler.loadPets(user.getUsername()));
 
         boolean running = true;
         while(running) {
-            System.out.println("\n===== Menu =====");
-            System.out.println("1. Add Pet");
-            System.out.println("2. View Pets");
-            System.out.println("3. Remove Pet");
-            System.out.println("4. Save & Exit");
-            System.out.println("\n==============");
+            // Display main menu
+            System.out.println("=================================");
+            System.out.println("|\t    Menu\t\t|");
+            System.out.println("=================================");
+            System.out.println("|\t\t\t\t|");
+            System.out.println("|\t1. Add Pet\t\t|");
+            System.out.println("|\t2. View Pets\t\t|");
+            System.out.println("|\t3. Remove Pet\t\t|");
+            System.out.println("|\t4. Save & Exit\t\t|");
+            System.out.println("|\t\t\t\t|");
+            System.out.println("=================================");
             System.out.print("Enter choice: ");
             switch(scanner.nextLine()) {
+                // 1. Add Pet
                 case "1":
-                    System.out.println("\nSelect Pet Type:");
-                    System.out.println("1. Dog");
-                    System.out.println("2. Cat");
-                    System.out.println("3. Rabbit");
-                    System.out.println("4. Hamster");
+                    System.out.println("=================================");
+                    System.out.println("|\t   Select Paw Type:\t|");
+                    System.out.println("=================================");
+                    System.out.println("|\t\t\t\t|");
+                    System.out.println("|\t1. Dog\t\t\t|");
+                    System.out.println("|\t2. Cat\t\t\t|");
+                    System.out.println("|\t3. Rabbit\t\t|");
+                    System.out.println("|\t4. Hamster\t\t|");
+                    System.out.println("|\t\t\t\t|");
+                    System.out.println("=================================");
                     System.out.print("Enter choice (1-4): ");
 
                     int choice;
@@ -57,6 +78,7 @@ public class PawCare {
                         continue;
                     }
 
+                    // Get pet name with validation (letters only)
                     String name;
                     while (true) {
                         System.out.print("Pet Name: ");
@@ -66,6 +88,7 @@ public class PawCare {
                         System.out.println("Invalid input. Name must contain letters only.");
                     }
 
+                    // Get pet age with validation (non-negative integers)
                     int age;
                     while (true) {
                         System.out.print("Pet Age: ");
@@ -90,18 +113,26 @@ public class PawCare {
                     }
 
                     petManager.addPet(pet);
-                    System.out.println("Pet added!");
+                    System.out.println("=================================");
+                    System.out.println(" Pet added!");
+                    System.out.println();
+                    // Display pet care details and tips
+                    pet.displayDetails();
                     break;
-
+                
+                // 2. View Pets
                 case "2": petManager.displayPets(); break;
-
+                
+                // 3. Remove Pet
                 case "3":
                     if(petManager.getPets().isEmpty()) {
                         System.out.println("No pets to remove.");
                         break;
                     }
                     petManager.displayPets();
+                    System.out.println("=================================");
                     System.out.print("Enter pet number to remove: ");
+                    
                     try {
                         int index = Integer.parseInt(scanner.nextLine()) - 1;
                         if(petManager.removePet(index)) System.out.println("Pet removed!");
@@ -109,16 +140,18 @@ public class PawCare {
                     } catch(Exception e) { System.out.println("Invalid input."); }
                     break;
 
+                // 4. Save & Exit
                 case "4":
                     FileHandler.savePets(user.getUsername(), petManager.getPets());
-                    System.out.println("Data saved. Goodbye" + user.getUsername() + "!");
+                    System.out.println("Data saved. Goodbye " + user.getUsername() + "!");
                     running = false;
+                    System.out.println("=================================");
+
                     break;
 
                 default: System.out.println("Invalid choice.");
             }
         }
-
         scanner.close();
     }
 }
