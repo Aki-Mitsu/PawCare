@@ -147,7 +147,7 @@ Data saved. Goodbye Shiro!
     <th> PawPals </th>
     <th> Name </th>
 <tr>
-    <td> <img src="https://avatars.githubusercontent.com/u/189685067?v=4" width="250"> </td>
+    <td> <img src="https://avatars.githubusercontent.com/u/189685067?v=4" width="100"> </td>
     <td><strong>Aguila, Al John M.</strong> <br/>
     <a href="https://github.com/shirokase" target="_blank">
     <div align = "center"><img src="https://logos-world.net/wp-content/uploads/2020/11/GitHub-Symbol.png" height="25" width="50" alt="shirokase GitHub">
@@ -157,7 +157,7 @@ Data saved. Goodbye Shiro!
 
 </tr>
 <tr>
-    <td><img src="https://avatars.githubusercontent.com/u/191365207?v=4" width="250"  </td>
+    <td><img src="https://avatars.githubusercontent.com/u/191365207?v=4" width="100"  </td>
     <td><strong>Casanova, Mickhael</strong> <br/>
     <a href="htthttps://github.com/akimits25" target="_blank">
     <div align = "center"><img src="https://logos-world.net/wp-content/uploads/2020/11/GitHub-Symbol.png" height="25" width="50"alt="akimits25 GitHub">
@@ -166,7 +166,7 @@ Data saved. Goodbye Shiro!
     </td>
 </tr>
 <tr>
-    <td><img src="https://avatars.githubusercontent.com/u/191188359?v=4" width="250" </td>
+    <td><img src="https://avatars.githubusercontent.com/u/191188359?v=4" width="100" </td>
     <td><strong>Torririt, Shawn Janxent</strong> <br/>
     <a href="https://github.com/shawnjanxent" target="_blank">
     <div align = "center"><img src="https://logos-world.net/wp-content/uploads/2020/11/GitHub-Symbol.png" height="25" width="50" alt="shaun GitHub">
