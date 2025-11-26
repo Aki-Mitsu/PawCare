@@ -1,5 +1,9 @@
 <h1 align = "center">🐈‍⬛ PawCare 🐈‍⬛	</h1>
 <h3 align = "center">🐾	Paw Pals 🐾	</h3>
+<p align = "center">
+  <b> CS 2105 
+  </b>
+</p>
 <table align="center">
   <tr>
     <td align="center">
