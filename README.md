@@ -23,36 +23,36 @@
 All user and pet data is saved locally, allowing users to return and manage their pets anytime.
 
 ##  🐾 Object-oriented Principles 🐾
-### 🔑 Encapsulation
+### 🔑 A. Encapsulation
 Encapsulation is applied through private fields in the `User` and `Pet` classes. Usernames, passwords, pet names, and ages are all stored privately, and access is provided through getter methods or dedicated methods such as `displayDetails()`. This protects sensitive data and ensures that it cannot be modified directly.
 
-### 📝 Abstraction
+### 📝 B. Abstraction
 Abstraction is achieved through the abstract `Pet` class and handler classes like `FileHandler`. `Pet` defines abstract methods that each pet subclass implements differently, while `FileHandler` abstracts file operations so that other parts of the program do not need to manage file I/O directly. This keeps the main program logic clean and focused.
 
 
-### 🩸 Inheritance
+### 🩸 C. Inheritance
 Inheritance is demonstrated in the pet hierarchy. `Dog`, `Cat`, `Rabbit`, and `Hamster` all inherit from `Pet`, sharing common attributes such as name and age, as well as methods like `displayDetails()` and `toString()`. Subclasses override methods to provide care instructions specific to their type, allowing easy extension without rewriting existing code.
 
-### 🧲 Polymorphism
+### 🧲 D. Polymorphism
 Polymorphism allows the program to dynamically handle pets of different types. `PetManager` can work with any object of type `Pet`, and calls to methods such as `displayDetails()` or `getFeedingTip()` automatically execute the correct subclass implementation at runtime. This makes the program flexible and scalable.
 
 ## 🐾 Project Structure 🐾
 ```
-📂 src/
-├── 📂 data/
+📁  src/
+├── 📁	data/
 |    ├── 🐈‍⬛ FileHandler.java  
-|    ├── 📂 user_data
-|    └── 📂 pets_data
-├── 📂 model/
+|    ├── 📁 user_data
+|    └── 📁	 pets_data
+├── 📁 model/
 |    ├── 🐈‍⬛ User.java
 |    ├── 🐈‍⬛ Pet.java
 |    ├── 🐈‍⬛ Cat.java
 |    ├── 🐈‍⬛ Dog.java
 |    ├── 🐈‍⬛ Hamster.java
 |    └── 🐈‍⬛ Rabbit.java
-├── 📂 PawCare/
+├── 📁 PawCare/
 |    └── 🐈‍⬛ PawCare.java
-└── 📂 system/
+└── 📁 system/
     ├── 🐈‍⬛ AuthService.java
     └── 🐈‍⬛ PetManager.java
     
