@@ -16,24 +16,24 @@ public class PawCare {
         User user = null;
 
         // Welcome message
-        System.out.println("=================================");
-        System.out.println("|\tWelcome to PawCare\t|");
-        System.out.println("=================================");
+        System.out.println("╔═══════════════════════════════╗");
+        System.out.println("║\tWelcome to PawCare\t║");
+        System.out.println("╚═══════════════════════════════╝");
 
         // Login and Register loop until user successfully logs in
         while(user == null) {
-            System.out.println("|\tChoose option: \t\t|");
-            System.out.println("|\t\t\t\t|");
-            System.out.println("|\t1. Login\t\t|\n|\t2. Register\t\t|");
-            System.out.print("|\t\t\t\t|");
-            System.out.println("\n=================================");
+            System.out.println("║\tChoose option: \t\t║");
+            System.out.println("║\t\t\t\t║");
+            System.out.println("║\t1. Login\t\t║\n║\t2. Register\t\t║");
+            System.out.print("║\t\t\t\t║");
+            System.out.println("\n╚═══════════════════════════════╝");
             // Handle user choice for login or registration
             switch(scanner.nextLine()) {
                 case "1": user = AuthService.login(scanner); break;
                 case "2": user = AuthService.register(scanner); break;
                 default: 
                         System.out.println("Invalid choice.");
-                        System.out.println("=================================");
+                        System.out.println("╔═══════════════════════════════╗");
             }
         }
 
@@ -44,30 +44,30 @@ public class PawCare {
         boolean running = true;
         while(running) {
             // Display main menu
-            System.out.println("=================================");
-            System.out.println("|\t    Menu\t\t|");
-            System.out.println("=================================");
-            System.out.println("|\t\t\t\t|");
-            System.out.println("|\t1. Add Pet\t\t|");
-            System.out.println("|\t2. View Pets\t\t|");
-            System.out.println("|\t3. Remove Pet\t\t|");
-            System.out.println("|\t4. Save & Exit\t\t|");
-            System.out.println("|\t\t\t\t|");
-            System.out.println("=================================");
+            System.out.println("╔═══════════════════════════════╗");
+            System.out.println("║\t    Menu\t\t║");
+            System.out.println("╚═══════════════════════════════╝");
+            System.out.println("║\t\t\t\t║");
+            System.out.println("║\t1. Add Pet\t\t║");
+            System.out.println("║\t2. View Pets\t\t║");
+            System.out.println("|\t3. Remove Pet\t\t║");
+            System.out.println("║\t4. Save & Exit\t\t║");
+            System.out.println("║\t\t\t\t║");
+            System.out.println("╚═══════════════════════════════╝");
             System.out.print("Enter choice: ");
             switch(scanner.nextLine()) {
                 // 1. Add Pet
                 case "1":
-                    System.out.println("=================================");
-                    System.out.println("|\t   Select Paw Type:\t|");
-                    System.out.println("=================================");
-                    System.out.println("|\t\t\t\t|");
-                    System.out.println("|\t1. Dog\t\t\t|");
-                    System.out.println("|\t2. Cat\t\t\t|");
-                    System.out.println("|\t3. Rabbit\t\t|");
-                    System.out.println("|\t4. Hamster\t\t|");
-                    System.out.println("|\t\t\t\t|");
-                    System.out.println("=================================");
+                    System.out.println("╔═══════════════════════════════╗");
+                    System.out.println("║\t   Select Paw Type:\t║");
+                    System.out.println("╚═══════════════════════════════╝");
+                    System.out.println("║\t\t\t\t║");
+                    System.out.println("║\t1. Dog\t\t\t║");
+                    System.out.println("║\t2. Cat\t\t\t║");
+                    System.out.println("║\t3. Rabbit\t\t║");
+                    System.out.println("║\t4. Hamster\t\t║");
+                    System.out.println("║\t\t\t\t║");
+                    System.out.println("╚═══════════════════════════════╝");
                     System.out.print("Enter choice (1-4): ");
 
                     int choice;
@@ -113,7 +113,7 @@ public class PawCare {
                     }
 
                     petManager.addPet(pet);
-                    System.out.println("=================================");
+                    System.out.println("═════════════════════════════════");
                     System.out.println(" Pet added!");
                     System.out.println();
                     // Display pet care details and tips
@@ -130,7 +130,7 @@ public class PawCare {
                         break;
                     }
                     petManager.displayPets();
-                    System.out.println("=================================");
+                    System.out.println("═════════════════════════════════");
                     System.out.print("Enter pet number to remove: ");
                     
                     try {
@@ -142,10 +142,11 @@ public class PawCare {
 
                 // 4. Save & Exit
                 case "4":
+                    System.out.println("╔═══════════════════════════════╗");
                     FileHandler.savePets(user.getUsername(), petManager.getPets());
-                    System.out.println("Data saved. Goodbye " + user.getUsername() + "!");
+                    System.out.println("║Data saved. Goodbye " + user.getUsername() + "!\t║");
                     running = false;
-                    System.out.println("=================================");
+                    System.out.println("╚═══════════════════════════════╝");
 
                     break;
 

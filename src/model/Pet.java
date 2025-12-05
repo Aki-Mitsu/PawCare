@@ -24,13 +24,13 @@ public abstract class Pet {
 
     // Method to display all details and care tips for the pet
     public void displayDetails() {
-        System.out.println("============================ Pet Care Details =============================");
+        System.out.println("═════════════════════════════════ Pet Care Details ═════════════════════════════════");
         System.out.println(" Name: " + name);
         System.out.println(" Age: " + age);
         System.out.println(" Feeding Tip: " + getFeedingTip());
         System.out.println(" Exercise Tip: " + getExerciseTip());
         System.out.println(" Grooming Tip: " + getGroomingTip());
-        System.out.println("===========================================================================");
+        System.out.println("════════════════════════════════════════════════════════════════════════════════════");
     }
 
     // Overrides the default toString method to show pet type, name, and age

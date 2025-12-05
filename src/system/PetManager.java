@@ -23,7 +23,7 @@ public class PetManager {
             return;
         }
 
-        System.out.println("\n=========== Your Pets ===========");
+        System.out.println("\n═══════════════ Your Pets ═══════════════");
         for (int i = 0; i < pets.size(); i++) {
             System.out.println((i + 1) + ". " + pets.get(i));
         }
